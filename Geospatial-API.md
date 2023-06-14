@@ -1,6 +1,8 @@
 ## GeoSpatial API
 본 페이지에서는 GeoSpatial API에 대한 소개와 활용을 기술한다.
 
+***
+
 ARCore Geospatial API란? 
 
 Google의 ARCore 플랫폼에서 제공되는 API. 
