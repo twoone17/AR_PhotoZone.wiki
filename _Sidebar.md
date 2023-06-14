@@ -7,4 +7,4 @@
 
 ### Structure
 * [Structure](https://github.com/twoone17/AR_PhotoZone/wiki/Structure)
-* [BaaS]
+* [BaaS](https://github.com/twoone17/AR_PhotoZone/wiki/BaaS)
