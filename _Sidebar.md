@@ -4,6 +4,7 @@
 
 ### Navigation
 
-### Demo
+### GeoSpatial API
+* [Geospatial API](https://github.com/twoone17/AR_PhotoZone/wiki/Geospatial-API#geospatial-api)
 
 ### Category1
