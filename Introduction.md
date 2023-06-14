@@ -13,7 +13,8 @@
 하지만 평생을 간직할 사진, 소위 말하는 "인생샷"을 건지기란 쉽지 않다. 좋은 사진을 찍기 위해서는 먼저 사진 찍기 좋은 위치를 찾아야 하며, 좋은 위치를 찾았다 하더라도 촬영 구도가 좋지 못하면 좋은 사진을 얻을 수 없다. 즉, 좋은 위치와 완벽한 촬영 구도 등이 어우러졌을 때 비로소 좋은 사진을 얻을 수 있다. 이는 결코 쉬운 일이 아니다.  
 실제로 Pic AR을 개발한 프로젝트 팀원 중 한명은, 자신은 사진을 너무 못찍어서 고민이라고 털어놓았다. 
 
-![image](https://github.com/twoone17/AR_PhotoZone/assets/82303989/9a3cc22d-ab46-48bd-a1b7-98ff77de1b0e) | ![image](https://github.com/twoone17/AR_PhotoZone/assets/82303989/b5ba4a8d-57e5-4963-bdde-754b82ca7c46)
+![image](https://github.com/twoone17/AR_PhotoZone/assets/82303989/9a3cc22d-ab46-48bd-a1b7-98ff77de1b0e)| ![image](https://github.com/twoone17/AR_PhotoZone/assets/82303989/b5ba4a8d-57e5-4963-bdde-754b82ca7c46)
+---|---|
 
 위 사진은 해당 팀원이 촬영한 사진과, 같은 장소에서 촬영된 다른 사진을 비교한 것이다.  
 같은 장소임에도 불구하고, 사진 구도와 거리 등에 따라 확연히 다른 퀄리티의 사진으로 변해버렸다.  
